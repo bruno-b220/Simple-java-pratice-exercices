@@ -1,5 +1,6 @@
-package Java.javaSImpleExercices.Date;
-
 public class Main {
-    // todo
+    public static void main(String[] args) {
+        // todo
+        System.out.println("todo");
+    }
 }
